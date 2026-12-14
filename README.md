@@ -1,9 +1,10 @@
 # 👋 Hi, I'm Hajer Ben Ghazi
 
-🎓 Final-year Computer Engineering student at the **Faculty of Sciences of Tunis (FST)**, Université de Tunis El Manar
-🧩 I build systems end to end: from a **VHDL component on an FPGA** to **multi-agent assistants in the cloud**
-📍 Tunis, Tunisia · **open to a 4-month internship starting April 2027**
+🎓 Final-year Computer Engineering student at the Faculty of Sciences of Tunis (FST), Université de Tunis El Manar
 
+🛡️ I design, secure, and deploy systems end to end — bridging embedded/IoT, cloud & DevOps, cybersecurity, and agentic AI
+
+📍 Tunis, Tunisia · Open to a 4-month internship starting February 2027
 ---
 
 ## 🔭 From silicon to cloud
